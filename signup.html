@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 32px;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 448px;
+            padding: 0 24px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #4b5563;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .login-button {
+            background-color: #e5e7eb;
+            color: #1f2937;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 9999px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .headline {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .headline h1 {
+            font-size: 30px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+
+        .highlight {
+            background-color: #fde68a;
+            padding: 2px 4px;
+            border-radius: 4px;
+            box-decoration-break: clone;
+        }
+
+        .subtitle {
+            color: #059669;
+            font-size: 12px;
+        }
+
+        .email-input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+            transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+        }
+        
+        .email-input:focus {
+            outline: none;
+            border-color: #10b981;
+            box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.5);
+        }
+
+        .terms-text {
+            font-size: 12px;
+            color: #4b5563;
+            margin-bottom: 24px;
+        }
+
+        .terms-text a {
+            color: #059669;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .continue-button {
+            width: 100%;
+            background-color: #059669;
+            color: #fff;
+            font-weight: 700;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.15s ease-in-out;
+        }
+
+        .continue-button:hover {
+            background-color: #047857;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 32px 0;
+            text-align: center;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex-grow: 1;
+            height: 1px;
+            background-color: #d1d5db;
+        }
+
+        .divider-text {
+            padding: 0 16px;
+            color: #6b7280;
+            font-size: 14px;
+            background-color: #fff;
+        }
+
+       .social-button {
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+    flex: 1;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.social-button:hover {
+    background-color: #f0f0f0;
+}
+.social-login {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="#" class="back-link">&lt;</a>
+            <div class="login-button">
+                <a style = "text-decoration: none;"href="login.html">Log in</a>
+            </div>
+        </div>
+
+        <div class="headline">
+            <h1>
+                Sign up and get <span class="highlight">$0 delivery free*</span>
+                on your first 3 orders
+            </h1>
+            <p class="subtitle">*Service fees and terms apply</p>
+        </div>
+
+        <form>
+            <input type="email" placeholder="Enter your email address" class="email-input">
+            
+            <p class="terms-text">
+                By continuing, you agree to our 
+                <a href="#">Terms of Service</a> & 
+                <a href="#">Privacy Policy</a>.
+            </p>
+
+            <button type="submit" class="continue-button">
+                Continue
+            </button>
+        </form>
+
+        <div class="divider">
+            <span class="divider-text">Or continue with</span>
+        </div>
+
+        <div class="social-login">
+            <button class="social-button google">
+                <img src="https://img.icons8.com/color/16/000000/google-logo.png" alt="Google"> Google
+            </button>
+            <button class="social-button facebook">
+                <img src="https://img.icons8.com/fluency/16/000000/facebook-new.png" alt="Facebook"> Facebook
+            </button>
+            <button class="social-button phone">
+                <img src="https://img.icons8.com/ios-filled/16/000000/phone.png" alt="Phone"> Phone
+            </button>
+        </div>
+    </div>
+</body>
+</html>
